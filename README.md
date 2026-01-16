@@ -1,5 +1,3 @@
-Iată un text complet și profesional pentru fișierul README.md, structurat special pentru a îndeplini cerințele academice și tehnice ale unui proiect de Senior Software Architect.
-
 Stock and Crypto Trading System
 1. Descrierea Proiectului
 Acest sistem este o platforma de tranzactionare simulata care permite gestionarea activelor de tip Stock (Actiuni) si Crypto. Sistemul respecta un set de reguli stricte de functionare (ROF), cum ar fi orarul de tranzactionare diferentiat si penalizari pentru strategiile de tip Day Trading.
