@@ -34,13 +34,13 @@ public class AutoTradingStrategy implements TradingStrategy {
             if (user.getBalance() >= totalValue) {
                 user.setBalance(user.getBalance() - totalValue);
                 user.addTransaction(new Transaction("AUTO_BUY", asset.getTicker(), quantity, currentPrice));
-                System.out.println("\n[AUTO-EXECUȚIE] Cumpărare automată reușită pentru " + asset.getTicker());
+                System.out.println("\n[AUTO-EXECUȚIE] Cumparare automata reusita pentru " + asset.getTicker());
             }
         } else if (tradeType.equalsIgnoreCase("SELL")) {
             // Aici am putea adăuga o verificare dacă user-ul are destule unități în portofoliu
             user.setBalance(user.getBalance() + totalValue);
             user.addTransaction(new Transaction("AUTO_SELL", asset.getTicker(), quantity, currentPrice));
-            System.out.println("\n[AUTO-EXECUȚIE] Vânzare automată reușită pentru " + asset.getTicker() + ". Profit marcat!");
+            System.out.println("\n[AUTO-EXECUTIE] Vanzare automata reusita pentru " + asset.getTicker() + ". Profit marcat!");
         }
     }
 

@@ -15,9 +15,10 @@ public class Main {
         market.addAsset(AssetFactory.createAsset("STOCK", "TSLA", 250.0, 1000));
         market.addAsset(AssetFactory.createAsset("CRYPTO", "BTC", 60000.0, 10));
         market.addAsset(AssetFactory.createAsset("CRYPTO", "ETH", 3000.0, 100));
+        market.addAsset(AssetFactory.createAsset("STOCK", "AMZN", 3300.0, 500));
 
         // 2. Setup Utilizator
-        System.out.println("=== TRADING SYSTEM (SOLID) ===");
+        System.out.println("=== TRADING SYSTEM  ===");
         System.out.print("Introdu nume utilizator: ");
         String name = scanner.nextLine();
         User user = new User(name, "pass", 50000.0);
